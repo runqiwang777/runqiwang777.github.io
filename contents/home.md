@@ -26,7 +26,10 @@ I plan to join the PhD program in Statistics at SJTU in Fall 2027, proudly under
 Ph.D. in Statistics · Sep 2027 – Jun 2032 (expected), advised by Prof. [Yiqing Lin](https://qf.sjtu.edu.cn/en/about/members/lin/)
 
 **Shanghai Jiao Tong University**  
-B.S. in Mathematics & Applied Mathematics and Artificial Intelligence · Sep 2023 – Jun 2027 (expected)
+B.S. in Mathematics & Applied Mathematics · Sep 2023 – Jun 2027 (expected)
+
+**Shanghai Jiao Tong University**  
+B.S. in Artificial Intelligence · Sep 2023 – Jun 2027 (expected)
 
 ### 🔍 Research Interests
 
