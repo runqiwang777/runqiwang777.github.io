@@ -2,7 +2,7 @@
 
 - **Unlearning Offline Stochastic Multi-Armed Bandits**, Jul 2025 – Feb 2026. Advisors: Prof. [Xutong Liu](https://xutongliu.me/), Prof. [Xuchuang Wang](https://xutongliu.me/), Prof. [Mengfan Xu](https://mengfanxu1997.github.io/), Prof. [Shuai Li](https://shuaili8.github.io/), and Prof. [Mohammad Hajiesmaili](https://groups.cs.umass.edu/hajiesmaili/).
 - **Near-Optimal Regret for Efficient Stochastic Combinatorial Semi-Bandits**, Feb 2025 – Jun 2025. Advisors: Prof. Xutong Liu and Prof. Shuai Li.
-- Research Intern, [**Quantitative Finance Research Center**](https://qf.sjtu.edu.cn/en/) of SJTU, Sep 2026 - present. Advisors: Prof. [Yiqing Lin](https://qf.sjtu.edu.cn/en/about/members/lin/) and Prof. [Samuel Drapeau](https://qf.sjtu.edu.cn/en/about/members/drapeau/).
+- **Quantitative Research Intern**, [Quantitative Finance Research Center](https://qf.sjtu.edu.cn/en/) of SJTU, Sep 2026 - present. Advisors: Prof. [Yiqing Lin](https://qf.sjtu.edu.cn/en/about/members/lin/) and Prof. [Samuel Drapeau](https://qf.sjtu.edu.cn/en/about/members/drapeau/).
 
 ### 🏢 Industry Experience
 
