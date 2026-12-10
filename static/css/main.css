@@ -54,9 +54,9 @@ a:hover { color: var(--heading); }
 
 .hero { min-height: 315px; display: flex; align-items: center; background: linear-gradient(rgba(4, 8, 18, .48), rgba(4, 8, 18, .48)), url("../../contents/images/building.jpg") center 48% / cover no-repeat; }
 .hero-inner h1 { margin: 0; color: #fff; font: 400 clamp(3.25rem, 5.4vw, 5rem)/1.04 var(--font-display); letter-spacing: -.03em; text-shadow: 0 1px 12px rgba(0, 0, 0, .18); }
-.portrait-band { height: 72px; background: #0d1425; }
+.portrait-band { height: 72px; background: var(--page); }
 .portrait-anchor { position: relative; height: 100%; }
-.portrait { position: absolute; right: 0; bottom: -28px; width: 180px; height: auto; border-radius: .35rem; border: 1px solid rgba(255, 255, 255, .7); background: #e7edf9; box-shadow: 0 14px 35px rgba(0, 0, 0, .26); }
+.portrait { position: absolute; right: 0; bottom: -28px; width: 180px; height: auto; border-radius: .35rem; border: 0; background: transparent; box-shadow: 0 14px 35px rgba(0, 0, 0, .22); }
 
 .content-section { padding: 5rem 0; scroll-margin-top: 80px; }
 .home-section { padding-top: 4.3rem; }
