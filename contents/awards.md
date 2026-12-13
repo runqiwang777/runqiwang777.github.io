@@ -1,5 +1,5 @@
-- Mathematical Contest in Modeling, Finalist Prize (Top 1%)<span class="entry-period">, <time datetime="2026">2026</time>.</span>
-- China Undergraduate Mathematical Contest in Modeling, National First Prize (Top 0.5%)<span class="entry-period">, <time datetime="2025">2025</time>.</span>
+- **M**athematical **C**ontest in **M**odeling, Finalist Prize (Top 1%)<span class="entry-period">, <time datetime="2026">2026</time>.</span>
+- **C**hina **U**ndergraduate **M**athematical **C**ontest in **M**odeling, National First Prize (Top 0.5%)<span class="entry-period">, <time datetime="2025">2025</time>.</span>
 - Chenchen Guo’s Scholarship of SJTU School of Mathematical Sciences<span class="entry-period">, <time datetime="2025">2025</time>.</span>
 - Outstanding Student Leader<span class="entry-period">, <time datetime="2025">2025</time>.</span>
 - The Tung Foundation’s Scholarship of SJTU<span class="entry-period">, <time datetime="2024">2024</time>.</span>
