@@ -12,4 +12,4 @@ B.S. in Double major of Mathematics & Applied Mathematics and Artificial Intelli
 
 ### 🔍 Research Interests
 
-My interests lie in **machine learning, AI agents, and quantitative finance**. My main research focuses on sequential decision-making, including deep learning-based model training and data/LLM-driven quantitative investment decisions. 
+My research interests center on **quantitative finance**. I am interested in developing systematic trading strategies, studying the mathematical principles behind sequential decisions under uncertainty in financial markets, and building AI agents that assist with investment research.

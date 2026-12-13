@@ -1,7 +1,7 @@
-- Mathematical Contest in Modeling, Finalist Prize (Top 1%), 2026.
-- China Undergraduate Mathematical Contest in Modeling, National First Prize (Top 0.5%), 2025.
-- Chenchen Guo’s Scholarship of SJTU School of Mathematical Sciences, 2025.
-- Outstanding Student Leader, 2025.
-- The Tung Foundation’s Scholarship of SJTU, 2024.
-- Second-Class Scholarship of SJTU, 2024.
-- Merit Student, 2024.
+- Mathematical Contest in Modeling, Finalist Prize (Top 1%)<span class="entry-period">, <time datetime="2026">2026</time>.</span>
+- China Undergraduate Mathematical Contest in Modeling, National First Prize (Top 0.5%)<span class="entry-period">, <time datetime="2025">2025</time>.</span>
+- Chenchen Guo’s Scholarship of SJTU School of Mathematical Sciences<span class="entry-period">, <time datetime="2025">2025</time>.</span>
+- Outstanding Student Leader<span class="entry-period">, <time datetime="2025">2025</time>.</span>
+- The Tung Foundation’s Scholarship of SJTU<span class="entry-period">, <time datetime="2024">2024</time>.</span>
+- Second-Class Scholarship of SJTU<span class="entry-period">, <time datetime="2024">2024</time>.</span>
+- Merit Student<span class="entry-period">, <time datetime="2024">2024</time>.</span>
