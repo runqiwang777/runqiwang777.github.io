@@ -10,7 +10,7 @@
           </svg>
         </a>
       </h3>
-      <p>Zichun Ye*, <strong>Runqi Wang*</strong>, Xuchuang Wang, Xutong Liu, Yiqing Lin, Shuai Li, Mohammad Hajiesmaili.</p>
+      <p>Zichun Ye*, <strong>Runqi Wang*</strong>, Xuchuang Wang, Xutong Liu, Shuai Li, Mohammad Hajiesmaili.</p>
       <p><em>In submission.</em></p>
       <p>We introduce machine unlearning for stochastic multi-armed bandits with offline data and establish provable unlearning guarantees.</p>
     </div>
