@@ -98,8 +98,6 @@
     target.replaceChildren(timeline);
   }
 
-  const timelinePreview = new URLSearchParams(location.search).get("timeline") === "1";
-
   document.querySelectorAll('[data-markdown]').forEach(async target => {
     const path = target.dataset.markdown;
     try {
@@ -107,7 +105,7 @@
       const response = await fetch(path);
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       target.innerHTML = window.marked.parse(await response.text());
-      if (timelinePreview && target.closest("#experience, #awards")) renderTimeline(target);
+      if (target.closest("#experience, #awards")) renderTimeline(target);
     } catch (error) {
       target.textContent = `Could not load ${path}. Open this page through a local web server or GitHub Pages.`;
       console.error(`Could not render ${path}:`, error);
