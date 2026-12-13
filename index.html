@@ -18,71 +18,61 @@
 
   <nav class="site-nav" aria-label="Primary navigation">
     <div class="container nav-inner">
-      <a class="brand" href="#page-top">Runqi Wang</a>
+      <a class="brand" href="#home" data-section="home">Runqi Wang</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu <span aria-hidden="true">☰</span></button>
-      <div class="nav-links" id="nav-links">
-        <a href="#home">Home</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#awards">Awards</a>
+      <div class="nav-links" id="nav-links" role="tablist" aria-label="Homepage sections">
+        <button class="nav-link is-active" type="button" role="tab" aria-selected="true" data-section="home">Home</button>
+        <button class="nav-link" type="button" role="tab" aria-selected="false" data-section="publications">Publications</button>
+        <button class="nav-link" type="button" role="tab" aria-selected="false" data-section="projects">Projects</button>
+        <button class="nav-link" type="button" role="tab" aria-selected="false" data-section="experience">Experience</button>
+        <button class="nav-link" type="button" role="tab" aria-selected="false" data-section="awards">Awards</button>
         <button class="theme-toggle" type="button" aria-label="Switch to light mode">☼ <span>Light</span></button>
       </div>
     </div>
   </nav>
 
-  <header class="hero" aria-label="About me">
-    <div class="container hero-inner"><h1>About me</h1></div>
-  </header>
-  <div class="portrait-band">
-    <div class="container portrait-anchor">
+  <main class="page-layout" id="main-content">
+    <aside class="profile-panel" aria-label="Profile and contact">
       <img class="portrait" src="contents/images/photo.jpg" alt="Portrait of Runqi Wang">
-    </div>
-  </div>
+      <h1>Runqi Wang (Allen)<span lang="zh-Hans">王润祺</span></h1>
+      <div class="profile-links" aria-label="Social links">
+        <a href="https://scholar.google.com/citations?user=yVI9KikAAAAJ" aria-label="Google Scholar" title="Google Scholar">Scholar</a>
+        <a href="https://orcid.org/0009-0009-0029-4575" aria-label="ORCID" title="ORCID">ORCID</a>
+        <a href="https://openreview.net/profile?id=~Runqi_Wang5" aria-label="OpenReview" title="OpenReview">OpenReview</a>
+        <a href="https://github.com/runqiwang777" aria-label="GitHub" title="GitHub">GitHub</a>
+        <a href="https://x.com/allen_wrq" aria-label="X" title="X">X</a>
+        <a href="https://www.linkedin.com/in/runqi-wang-4352a03a7/" aria-label="LinkedIn" title="LinkedIn">LinkedIn</a>
+        <a href="https://www.kaggle.com/runqiallenwang" aria-label="Kaggle" title="Kaggle">Kaggle</a>
+        <a href="https://www.instagram.com/runqiwang777/" aria-label="Instagram" title="Instagram">Instagram</a>
+        <a href="https://www.xiaohongshu.com/user/profile/64ac022b000000001001ebb3" aria-label="Xiaohongshu" title="Xiaohongshu">RedNote</a>
+      </div>
+      <div class="profile-contact">
+        <a href="mailto:allen-w@sjtu.edu.cn">allen-w@sjtu.edu.cn</a>
+        <a href="mailto:runqiwang777@gmail.com">runqiwang777@gmail.com</a>
+      </div>
+    </aside>
 
-  <main id="main-content">
-    <section class="content-section home-section" id="home" aria-labelledby="home-heading">
-      <div class="container">
-        <h2 class="section-heading" id="home-heading"><span class="section-number">01</span>Runqi Wang (Allen) <span lang="zh-Hans">王润祺</span></h2>
+    <div class="section-viewport">
+      <section class="content-section home-section is-active" id="home" role="tabpanel" aria-labelledby="home-tab">
         <div class="markdown-content prose intro-prose" data-markdown="contents/home.md" aria-live="polite"></div>
-      </div>
-    </section>
-
-    <section class="content-section alt-section" id="publications" aria-labelledby="publications-heading">
-      <div class="container">
-        <h2 class="section-heading" id="publications-heading"><span class="section-number">02</span><span class="heading-icon" aria-hidden="true">▤</span> Publications</h2>
+      </section>
+      <section class="content-section alt-section" id="publications" role="tabpanel" aria-labelledby="publications-tab" hidden>
+        <h2 class="section-heading">Publications</h2>
         <div class="markdown-content" data-markdown="contents/publications.md" aria-live="polite"></div>
-      </div>
-    </section>
-
-    <section class="content-section" id="projects" aria-labelledby="projects-heading">
-      <div class="container">
-        <h2 class="section-heading" id="projects-heading"><span class="section-number">03</span><span class="heading-icon" aria-hidden="true">▱</span> Projects</h2>
+      </section>
+      <section class="content-section" id="projects" role="tabpanel" aria-labelledby="projects-tab" hidden>
+        <h2 class="section-heading">Projects</h2>
         <div class="markdown-content" data-markdown="contents/projects.md" aria-live="polite"></div>
-      </div>
-    </section>
-
-    <section class="content-section alt-section" id="experience" aria-labelledby="experience-heading">
-      <div class="container prose">
-        <h2 class="section-heading" id="experience-heading"><span class="section-number">04</span><span class="heading-icon" aria-hidden="true">◇</span> Experience</h2>
+      </section>
+      <section class="content-section alt-section prose" id="experience" role="tabpanel" aria-labelledby="experience-tab" hidden>
+        <h2 class="section-heading">Experience</h2>
         <div class="markdown-content" data-markdown="contents/experience.md" aria-live="polite"></div>
-      </div>
-    </section>
-
-    <section class="content-section" id="awards" aria-labelledby="awards-heading">
-      <div class="container prose">
-        <h2 class="section-heading" id="awards-heading"><span class="section-number">05</span><span class="heading-icon" aria-hidden="true">♧</span> Awards</h2>
+      </section>
+      <section class="content-section prose" id="awards" role="tabpanel" aria-labelledby="awards-tab" hidden>
+        <h2 class="section-heading">Awards</h2>
         <div class="markdown-content" data-markdown="contents/awards.md" aria-live="polite"></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>© <span id="year">2026</span> Runqi Wang. Personal content and media are not licensed for reuse.</p>
-      <p><a href="https://github.com/runqiwang777" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="mailto:allen-w@sjtu.edu.cn">Contact</a> · <a href="https://github.com/senli1073/academic-homepage-template" target="_blank" rel="noopener noreferrer">Original template by Sen Li</a></p>
-      <p class="footer-credit">Reconstructed from an earlier academic homepage. The original template is credited in <a href="NOTICE.md">NOTICE.md</a>.</p>
+      </section>
     </div>
-  </footer>
+  </main>
 </body>
 </html>
