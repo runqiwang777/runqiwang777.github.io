@@ -76,8 +76,25 @@ a:hover { color: var(--heading); }
 .entry-art::before { position: absolute; inset: 0; content: ""; background-image: linear-gradient(0deg, transparent 23%, rgba(255,255,255,.08) 24%, transparent 25%), linear-gradient(90deg, transparent 23%, rgba(255,255,255,.08) 24%, transparent 25%); background-size: 28px 28px; }
 .entry-art span { position: relative; font: 600 2.5rem/1 Georgia, serif; }
 .entry-art small { position: relative; font-size: .85rem; letter-spacing: .03em; }
-.bandits-art { background: linear-gradient(135deg, #4e5fbb, #18214a); }
-.semi-art { background: linear-gradient(135deg, #368f9d, #152e5a); }
+.entry-art.publication-preview {
+  height: auto;
+  align-self: center;
+  border-radius: .4rem;
+  background: #fff;
+}
+
+.publication-preview::before { content: none; }
+
+.publication-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.publication-preview:hover,
+.publication-preview:focus-visible {
+  border-color: var(--accent);
+}
 .tracer-preview { background: #080f1c; }
 .tracer-preview::before { content: none; }
 .tracer-preview img { display: block; width: 100%; height: 100%; object-fit: contain; }
@@ -113,6 +130,7 @@ a:hover { color: var(--heading); }
   .section-heading { flex-wrap: wrap; column-gap: .45rem; font-size: 2.55rem; }
   .entry-card { flex-direction: column; gap: 1rem; padding: .85rem; }
   .entry-art { flex: 0 0 auto; width: 100%; height: 180px; }
+  .publication-preview { max-width: 420px; }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
