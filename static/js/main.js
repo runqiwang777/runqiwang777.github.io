@@ -49,6 +49,29 @@
   const initial = location.hash.slice(1);
   if (panels.some(panel => panel.id === initial)) showSection(initial);
 
+  const imagePreview = document.querySelector('.image-preview');
+  const previewImage = imagePreview.querySelector('.image-preview-img');
+
+  document.querySelector('.section-viewport').addEventListener('click', event => {
+    const link = event.target.closest('#publications a.entry-art, #projects a.entry-art');
+    if (!link || event.defaultPrevented || event.button !== 0 ||
+        event.ctrlKey || event.metaKey || event.shiftKey || event.altKey ||
+        typeof imagePreview.showModal !== 'function') return;
+
+    previewImage.alt = link.querySelector('img')?.alt ?? '';
+    previewImage.src = link.href;
+    imagePreview.showModal();
+    event.preventDefault();
+  });
+
+  imagePreview.addEventListener('click', event => {
+    if (event.target === imagePreview) imagePreview.close();
+  });
+
+  imagePreview.addEventListener('close', () => {
+    if (!imagePreview.open) previewImage.removeAttribute('src');
+  });
+
   function renderTimeline(target) {
     const items = [];
     let category = "";
