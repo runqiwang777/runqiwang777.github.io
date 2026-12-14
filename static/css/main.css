@@ -1,7 +1,7 @@
 :root {
   color-scheme: dark;
   --page: #12192c;
-  --page-gutter: clamp(1rem, 5vw, 6rem);
+  --page-gutter: clamp(1rem, 3vw, 2rem);
   --nav: #0d1425;
   --surface: #151e32;
   --border: #303b58;
@@ -38,7 +38,7 @@ a { color: var(--link); text-underline-offset: .17em; }
 a:hover { color: var(--heading); }
 .container,
 .page-layout {
-  width: calc(100% - 2 * var(--page-gutter));
+  width: max(80%, min(64rem, calc(100% - 2 * var(--page-gutter))));
   margin-inline: auto;
 }
 .skip-link { position: absolute; z-index: 100; top: -5rem; left: 1rem; padding: .5rem 1rem; background: var(--surface); }
@@ -78,7 +78,7 @@ a:hover { color: var(--heading); }
 .entry-card { display: flex; align-items: flex-start; gap: 1.5rem; padding: 1.1rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--surface); box-shadow: 0 8px 28px var(--shadow); }
 .entry-art {
   display: block;
-  flex: 0 0 min(32%, 280px);
+  flex: 0 0 min(36%, 320px);
   min-width: 0;
   align-self: center;
   overflow: hidden;
@@ -128,7 +128,7 @@ a:hover { color: var(--heading); }
   .content-section { padding-bottom: 4rem; }
   .section-heading { flex-wrap: wrap; column-gap: .45rem; font-size: 2.55rem; }
   .entry-card { flex-direction: column; gap: 1rem; padding: .85rem; }
-  .entry-art { flex: none; width: min(100%, 360px); }
+  .entry-art { flex: none; width: min(100%, 400px); }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
