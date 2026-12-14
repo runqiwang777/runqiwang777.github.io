@@ -1,6 +1,8 @@
 <div class="entry-list">
   <article class="entry-card">
-    <a class="entry-art tracer-preview" href="https://github.com/runqiwang777/TRACER/blob/main/TRACER.png" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size TRACER project graphic"><img src="https://raw.githubusercontent.com/runqiwang777/TRACER/main/TRACER.png" alt="TRACER project workflow infographic" loading="lazy"></a>
+    <a class="entry-art" href="https://raw.githubusercontent.com/runqiwang777/TRACER/main/TRACER.png" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size TRACER project graphic">
+      <img src="https://raw.githubusercontent.com/runqiwang777/TRACER/main/TRACER.png" alt="TRACER project workflow infographic" loading="lazy">
+    </a>
     <div class="entry-text">
       <h3>🧩 <a href="https://runqiwang777.github.io/TRACER" target="_blank" rel="noopener noreferrer">TRACER</a>
         <span class="entry-actions">
@@ -17,7 +19,9 @@
     </div>
   </article>
   <article class="entry-card">
-    <a class="entry-art tracer-preview" href="https://github.com/runqiwang777/QuantGlean/blob/main/assets/QuantGlean.png" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size QuantGlean project graphic"><img src="https://raw.githubusercontent.com/runqiwang777/QuantGlean/main/assets/QuantGlean.png" alt="QuantGlean research analysis workflow" loading="lazy"></a>
+    <a class="entry-art" href="https://raw.githubusercontent.com/runqiwang777/QuantGlean/main/assets/QuantGlean.png" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size QuantGlean project graphic">
+      <img src="https://raw.githubusercontent.com/runqiwang777/QuantGlean/main/assets/QuantGlean.png" alt="QuantGlean research analysis workflow" loading="lazy">
+    </a>
     <div class="entry-text">
       <h3>🔎 <a href="https://runqiwang777.github.io/QuantGlean/" target="_blank" rel="noopener noreferrer">QuantGlean 量研拾萃</a>
         <span class="entry-actions">

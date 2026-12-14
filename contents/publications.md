@@ -1,6 +1,6 @@
 <div class="entry-list">
   <article class="entry-card publication-card">
-    <a class="entry-art publication-preview" href="contents/images/unlearning.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Bandit Unlearning results table">
+    <a class="entry-art" href="contents/images/unlearning.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Bandit Unlearning results table">
       <img src="contents/images/unlearning.png" alt="Upper and lower bounds for bandit unlearning under fixed-sample and distribution models" width="1020" height="503" loading="lazy">
     </a>
     <div class="entry-text">
@@ -18,7 +18,7 @@
     </div>
   </article>
   <article class="entry-card publication-card">
-    <a class="entry-art publication-preview" href="contents/images/CMOSS.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size CMOSS comparison table">
+    <a class="entry-art" href="contents/images/CMOSS.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size CMOSS comparison table">
       <img src="contents/images/CMOSS.png" alt="Comparison of CMOSS with other algorithms by regret bound and per-round computation cost" width="1652" height="701" loading="lazy">
     </a>
     <div class="entry-text">

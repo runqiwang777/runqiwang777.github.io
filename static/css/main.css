@@ -72,33 +72,28 @@ a:hover { color: var(--heading); }
 .prose strong, .entry-text strong { color: var(--heading); }
 .entry-list { display: grid; gap: 1.35rem; }
 .entry-card { display: flex; align-items: flex-start; gap: 1.5rem; padding: 1.1rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--surface); box-shadow: 0 8px 28px var(--shadow); }
-.entry-art { position: relative; display: flex; flex: 0 0 220px; flex-direction: column; justify-content: center; align-items: center; gap: .25rem; width: 220px; height: 138px; overflow: hidden; border-radius: .7rem; border: 1px solid var(--border); color: #f5f8ff; text-align: center; }
-.entry-art::before { position: absolute; inset: 0; content: ""; background-image: linear-gradient(0deg, transparent 23%, rgba(255,255,255,.08) 24%, transparent 25%), linear-gradient(90deg, transparent 23%, rgba(255,255,255,.08) 24%, transparent 25%); background-size: 28px 28px; }
-.entry-art span { position: relative; font: 600 2.5rem/1 Georgia, serif; }
-.entry-art small { position: relative; font-size: .85rem; letter-spacing: .03em; }
-.entry-art.publication-preview {
-  height: auto;
+.entry-art {
+  display: block;
+  flex: 0 0 min(44%, 340px);
+  min-width: 0;
   align-self: center;
+  overflow: hidden;
+  border: 1px solid var(--border);
   border-radius: .4rem;
   background: #fff;
 }
 
-.publication-preview::before { content: none; }
-
-.publication-preview img {
+.entry-art img {
   display: block;
   width: 100%;
   height: auto;
 }
 
-.publication-preview:hover,
-.publication-preview:focus-visible {
+.entry-art:hover,
+.entry-art:focus-visible {
   border-color: var(--accent);
 }
-.tracer-preview { background: #080f1c; }
-.tracer-preview::before { content: none; }
-.tracer-preview img { display: block; width: 100%; height: 100%; object-fit: contain; }
-.tracer-preview:hover { border-color: var(--accent); }
+
 .entry-text { flex: 1; min-width: 0; }
 .entry-text h3 { margin: .05rem 0 .55rem; color: var(--heading); font-size: 1.25rem; font-weight: 700; line-height: 1.4; }
 .entry-text p { margin: .28rem 0; }
@@ -129,8 +124,7 @@ a:hover { color: var(--heading); }
   .content-section { padding-bottom: 4rem; }
   .section-heading { flex-wrap: wrap; column-gap: .45rem; font-size: 2.55rem; }
   .entry-card { flex-direction: column; gap: 1rem; padding: .85rem; }
-  .entry-art { flex: 0 0 auto; width: 100%; height: 180px; }
-  .publication-preview { max-width: 420px; }
+  .entry-art { flex: none; width: min(100%, 540px); }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
