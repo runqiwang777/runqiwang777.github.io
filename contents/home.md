@@ -1,4 +1,4 @@
-My name is **Runqi Wang (Allen)**. I am an undergraduate student at the [School of Mathematical Sciences](https://math.sjtu.edu.cn/), [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), pursuing a double major in **Mathematics and Applied Mathematics** and **Artificial Intelligence**.
+My name is **Runqi Wang (Allen) 王润祺**. I am an undergraduate student at the [School of Mathematical Sciences](https://math.sjtu.edu.cn/), [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), pursuing a double major in **Mathematics and Applied Mathematics** and **Artificial Intelligence**.
 
 I plan to join the PhD program in Statistics at SJTU in Fall 2027, proudly under the supervision of Prof. [Yiqing Lin](https://qf.sjtu.edu.cn/en/about/members/lin/).  I am interested in work connecting rigorous theory with real-world applications, and I am always happy to exchange ideas.
 
