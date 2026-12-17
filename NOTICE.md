@@ -2,7 +2,7 @@
 
 The site uses [Marked v5.1.0](https://github.com/markedjs/marked/tree/v5.1.0) to render Markdown. The license notices for the bundled parser are included below.
 
-The Google Scholar, GitHub, and Xiaohongshu icons are from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0 1.0). The LinkedIn icon is from [Font Awesome Free](https://github.com/FortAwesome/Font-Awesome) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), Copyright Fonticons, Inc.). The icons are embedded as SVG with theme-dependent colors. The logos remain trademarks of their respective owners.
+The Google Scholar, GitHub, Xiaohongshu, and Bilibili icons are from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0 1.0). The LinkedIn icon is from [Font Awesome Free](https://github.com/FortAwesome/Font-Awesome) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), Copyright Fonticons, Inc.). The icons are embedded as SVG with theme-dependent colors. The logos remain trademarks of their respective owners.
 
 The homepage uses [Newsreader](https://github.com/productiontype/Newsreader) for headings and [Inter](https://github.com/rsms/inter) for body text. Both are open-source fonts licensed under the SIL Open Font License 1.1 and load through Google Fonts.
 
