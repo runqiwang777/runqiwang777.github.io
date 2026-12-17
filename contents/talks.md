@@ -1,0 +1,1 @@
+- **<span lang="zh-Hans">强基，并且真的喜欢数学，是一种什么样的体验（省流：量化了【个人的奋斗 S9E10】</span>**<span class="entry-period">, <time datetime="2026-07-22">Jul 22, 2026</time>.</span> [Watch on Bilibili](https://www.bilibili.com/video/BV1fvgk6yEdK/)

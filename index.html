@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="static/css/main.css?v=balanced-layout-1">
   <script defer src="static/js/marked.min.js"></script>
-  <script defer src="static/js/main.js?v=image-preview-1"></script>
+  <script defer src="static/js/main.js?v=talks-1"></script>
 </head>
 <body id="page-top">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -25,6 +25,7 @@
         <button class="nav-link" type="button" role="tab" aria-selected="false" data-section="publications">Publications</button>
         <button class="nav-link" type="button" role="tab" aria-selected="false" data-section="projects">Projects</button>
         <button class="nav-link" type="button" role="tab" aria-selected="false" data-section="experience">Experience</button>
+        <button class="nav-link" id="talks-tab" type="button" role="tab" aria-controls="talks" aria-selected="false" data-section="talks">Talks</button>
         <button class="nav-link" type="button" role="tab" aria-selected="false" data-section="awards">Awards</button>
         <button class="theme-toggle" type="button" aria-label="Switch to light mode">☼ <span>Light</span></button>
       </div>
@@ -77,6 +78,10 @@
       <section class="content-section prose unmarked-list" id="experience" role="tabpanel" aria-labelledby="experience-tab" hidden>
         <h2 class="section-heading">Experience</h2>
         <div class="markdown-content" data-markdown="contents/experience.md?v=month-name-1" aria-live="polite"></div>
+      </section>
+      <section class="content-section prose unmarked-list" id="talks" role="tabpanel" aria-labelledby="talks-tab" hidden>
+        <h2 class="section-heading">Talks</h2>
+        <div class="markdown-content" data-markdown="contents/talks.md" aria-live="polite"></div>
       </section>
       <section class="content-section prose unmarked-list" id="awards" role="tabpanel" aria-labelledby="awards-tab" hidden>
         <h2 class="section-heading">Awards</h2>

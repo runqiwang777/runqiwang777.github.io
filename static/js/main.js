@@ -128,7 +128,7 @@
       const response = await fetch(path);
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       target.innerHTML = window.marked.parse(await response.text());
-      if (target.closest("#experience, #awards")) renderTimeline(target);
+      if (target.closest("#experience, #awards, #talks")) renderTimeline(target);
     } catch (error) {
       target.textContent = `Could not load ${path}. Open this page through a local web server or GitHub Pages.`;
       console.error(`Could not render ${path}:`, error);
