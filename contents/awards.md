@@ -1,5 +1,5 @@
-- 2026 **M**athematical **C**ontest in **M**odeling, Finalist Prize (Top 1%)<span class="entry-period">, <time datetime="2026-05">May 2026</time>.</span>
-- 2025 **C**hina **U**ndergraduate **M**athematical **C**ontest in **M**odeling, National First Prize (Top 0.5%)<span class="entry-period">, <time datetime="2025-11">Nov 2025</time>.</span>
+- **M**athematical **C**ontest in **M**odeling, Finalist Prize (Top 1%)<span class="entry-period">, <time datetime="2026-05">May 2026</time>.</span>
+- **C**hina **U**ndergraduate **M**athematical **C**ontest in **M**odeling, National First Prize (Top 0.5%)<span class="entry-period">, <time datetime="2025-11">Nov 2025</time>.</span>
 - Outstanding Student Leader<span class="entry-period">, <time datetime="2025-10">Oct 2025</time>.</span>
 - Chenchen Guo’s Scholarship of SJTU School of Mathematical Sciences<span class="entry-period">, <time datetime="2025-01">Jan 2025</time>.</span>
 - The Tung Foundation’s Scholarship of SJTU<span class="entry-period">, <time datetime="2024-12">Dec 2024</time>.</span>
