@@ -13,7 +13,7 @@
         </a>
       </h3>
       <p>Zichun Ye*, <strong>Runqi Wang*</strong>, Xuchuang Wang, Xutong Liu, Shuai Li, Mohammad Hajiesmaili.</p>
-      <p><em>In submission.</em></p>
+      <p><em>Preprint.</em></p>
       <p>We introduce machine unlearning for stochastic multi-armed bandits with offline data and establish provable unlearning guarantees.</p>
     </div>
   </article>
@@ -31,7 +31,7 @@
         </a>
       </h3>
       <p>Zichun Ye, <strong>Runqi Wang</strong>, Xutong Liu, Shuai Li.</p>
-      <p><em>In submission.</em></p>
+      <p><em>Preprint.</em></p>
       <p>We propose an efficient algorithm achieving near-optimal regret for stochastic combinatorial semi-bandits, shaving off the <math aria-label="log T"><mi mathvariant="normal">log</mi><mi>T</mi></math> term.</p>
     </div>
   </article>
