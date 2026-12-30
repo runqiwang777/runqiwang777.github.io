@@ -184,11 +184,12 @@ body { display: flex; flex-direction: column; }
   letter-spacing: 0;
 }
 .profile-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: .35rem;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  width: 100%;
 }
+
+.profile-links .icon-link { width: 100%; }
 
 .icon-link {
   display: inline-grid;
@@ -325,8 +326,10 @@ body { display: flex; flex-direction: column; }
   .profile-panel { grid-template-columns: 96px minmax(0,1fr); gap: .55rem .8rem; }
   .profile-panel .portrait { width: 96px; }
   .profile-panel h1 { font-size: 1.35rem; }
-  .profile-links { gap: .2rem; }
-  .profile-links .icon-link { width: 2rem; height: 2rem; }
+}
+
+@media (max-width: 390px) {
+  .profile-panel { grid-template-columns: 1fr; justify-items: center; }
 }
 
 .casual-photo {
