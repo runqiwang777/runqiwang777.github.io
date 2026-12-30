@@ -282,6 +282,25 @@ body { display: flex; flex-direction: column; }
   margin: .2rem 0 0;
 }
 
+.talk-row {
+  display: grid;
+  grid-template-columns: min(36%, 320px) minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+}
+.talk-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .55rem;
+}
+.talk-cover:hover img { opacity: .9; }
+
+@media (max-width: 760px) {
+  .talk-row { grid-template-columns: 1fr; gap: .65rem; }
+  .talk-cover { width: min(100%, 400px); }
+}
+
 .section-heading-row {
   display: flex;
   flex-wrap: wrap;
