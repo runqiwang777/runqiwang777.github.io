@@ -420,3 +420,30 @@ body:has(.image-preview[open]) { overflow: hidden; }
   line-height: 1;
   cursor: pointer;
 }
+
+/* Blog and long-form reading */
+@media (min-width: 901px) and (max-width: 1100px) {
+  .nav-inner { gap: .6rem; }
+  .nav-links { gap: .2rem; }
+  .nav-link { padding-inline: .35rem; }
+}
+.post-summary { max-width: 760px; padding: 1.25rem 0; border-block: 1px solid var(--border); }
+.post-summary time, .post-summary footer, .reader .byline, .reader > a {
+  font: 400 .93rem/1.8 var(--font-body);
+  color: var(--muted);
+}
+.post-summary h3 { margin: .55rem 0; font-size: clamp(1.45rem, 2vw, 1.8rem); }
+.post-summary a, .reader > a { color: var(--link); text-decoration: none; }
+.post-summary a:hover, .reader > a:hover { text-decoration: underline; }
+.post-summary p { margin: .6rem 0 1rem; font-size: 1.1rem; line-height: 1.9; }
+.reading .profile-panel { display: none; }
+.reading .page-layout { display: block; width: 100%; padding: 0; }
+.reading .reader { padding: 2rem 0 4rem; }
+.reader > * { display: block; width: min(760px, 90%); margin-inline: auto; }
+.reader article, .post-summary h3 {
+  font-family: "Noto Serif SC", "Songti SC", "Source Han Serif SC", SimSun, serif;
+}
+.reader article { font-size: clamp(18px, 1.5vw, 20px); line-height: 1.95; }
+.reader h1 { font-size: clamp(1.65rem, 4vw, 2.35rem); line-height: 1.4; color: var(--heading); margin: 1.6rem 0 .65rem; }
+.reader .byline { margin: 0 0 1.7rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
+.reader article > p:not(.byline) { margin: 0 0 1.2em; }

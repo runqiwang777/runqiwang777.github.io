@@ -18,20 +18,29 @@
   setTheme(savedTheme === 'light' ? 'light' : 'dark');
   themeButton.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
 
+  const siteTitle = document.title;
   function showSection(id) {
+    const reading = id.startsWith('blog/');
+    const panel = document.getElementById(id);
+    root.classList.toggle('reading', reading);
+    document.title = reading ? panel.querySelector('h1')?.textContent || siteTitle : siteTitle;
     panels.forEach(panel => {
       const active = panel.id === id;
       panel.hidden = !active;
       panel.classList.toggle('is-active', active);
     });
     document.querySelectorAll('.nav-link').forEach(button => {
-      const active = button.dataset.section === id;
+      const active = button.dataset.section === id.split('/')[0];
       button.classList.toggle('is-active', active);
       button.setAttribute('aria-selected', String(active));
       button.tabIndex = active ? 0 : -1;
     });
     history.replaceState(null, '', `#${id}`);
     navMenu(false);
+    if (reading || id === 'blog') {
+      panel.scrollTop = 0;
+      window.scrollTo(0, 0);
+    }
   }
   function navMenu(open) {
     menuButton.setAttribute('aria-expanded', String(open));
@@ -128,6 +137,14 @@
       const response = await fetch(path);
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       target.innerHTML = window.marked.parse(await response.text());
+      if (target.closest('.reader')) {
+        const heading = target.querySelector('h1');
+        const meta = document.createElement('p');
+        meta.className = 'byline';
+        meta.textContent = 'Runqi Wang (Allen) · Dec 27, 2026 · 约 6 分钟阅读';
+        heading.after(meta);
+        if (target.closest('.is-active')) document.title = heading.textContent;
+      }
       if (target.closest("#experience, #awards, #talks")) renderTimeline(target);
     } catch (error) {
       target.textContent = `Could not load ${path}. Open this page through a local web server or GitHub Pages.`;

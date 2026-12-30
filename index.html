@@ -9,9 +9,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="static/css/main.css?v=talk-cover-1">
+  <link rel="stylesheet" href="static/css/main.css?v=blog-1">
   <script defer src="static/js/marked.min.js"></script>
-  <script defer src="static/js/main.js?v=talks-1"></script>
+  <script defer src="static/js/main.js?v=blog-1"></script>
 </head>
 <body id="page-top">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -26,6 +26,7 @@
         <button class="nav-link" type="button" role="tab" aria-selected="false" data-section="projects">Projects</button>
         <button class="nav-link" type="button" role="tab" aria-selected="false" data-section="experience">Experience</button>
         <button class="nav-link" id="talks-tab" type="button" role="tab" aria-controls="talks" aria-selected="false" data-section="talks">Talks</button>
+        <button class="nav-link" id="blog-tab" type="button" role="tab" aria-controls="blog" aria-selected="false" data-section="blog">Blog</button>
         <button class="nav-link" type="button" role="tab" aria-selected="false" data-section="awards">Awards</button>
         <button class="theme-toggle" type="button" aria-label="Switch to light mode">☼ <span>Light</span></button>
       </div>
@@ -88,6 +89,15 @@
       <section class="content-section prose unmarked-list" id="talks" role="tabpanel" aria-labelledby="talks-tab" hidden>
         <h2 class="section-heading">Talks</h2>
         <div class="markdown-content" data-markdown="contents/talks.md?v=talk-cover-1" aria-live="polite"></div>
+      </section>
+      <section class="content-section" id="blog" role="tabpanel" aria-labelledby="blog-tab" hidden>
+        <h2 class="section-heading">Blog</h2>
+        <div data-markdown="contents/blog.md"></div>
+      </section>
+      <section class="content-section reader" id="blog/disenchantment-of-difficulty" role="tabpanel" aria-labelledby="blog-tab" hidden>
+        <a href="#blog">← Back to Blog</a>
+        <article lang="zh-Hans" data-markdown="contents/blog/2026-12-27-disenchantment-of-difficulty.md"></article>
+        <a href="#blog">← Back to Blog</a>
       </section>
       <section class="content-section prose unmarked-list" id="awards" role="tabpanel" aria-labelledby="awards-tab" hidden>
         <h2 class="section-heading">Awards</h2>
