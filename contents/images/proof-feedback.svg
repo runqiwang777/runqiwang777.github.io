@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 174" width="480" height="174">
+  <rect width="480" height="174" fill="#f6f9ff"/>
+  <path fill="none" stroke="#829ac3" stroke-width="2.5" d="M132 70h51l-8-7m8 7-8 7M297 70h51l-8-7m8 7-8 7"/>
+  <g transform="translate(75 70)">
+    <g stroke="#3157a6" fill="#edf4ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M-24-26H24V26H-24Z M-14-14H14 M-14-3H4"/><path stroke="#cb6747" d="M-14 11l6-4 6 4 6-4 6 4"/></g>
+    <text y="65" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#203653">Diagnostics</text>
+  </g>
+  <g transform="translate(240 70)">
+    <g stroke="#3157a6" fill="#edf4ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M-14-14L-29 0l15 14M14-14L29 0 14 14M6-23L-6 23"/></g>
+    <text y="65" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#203653">Repair</text>
+  </g>
+  <g transform="translate(405 70)">
+    <g stroke="#3157a6" fill="#edf4ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><circle r="26"/><path d="M-12 0l8 9 17-19"/></g>
+    <text y="65" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#203653">Verify</text>
+  </g>
+</svg>

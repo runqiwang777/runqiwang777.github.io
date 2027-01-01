@@ -12,7 +12,7 @@
           </svg>
         </a>
       </h3>
-      <p>Zichun Ye*, <strong>Runqi Wang*</strong>, Xuchuang Wang, Xutong Liu, Shuai Li, Mohammad Hajiesmaili.</p>
+      <p>Zichun Ye<sup>*</sup>, <strong>Runqi Wang<sup>*</sup></strong>, Xuchuang Wang, Xutong Liu, Shuai Li, Mohammad Hajiesmaili.</p>
       <p><em>Preprint.</em></p>
       <p>We introduce machine unlearning for stochastic multi-armed bandits with offline data and establish provable unlearning guarantees.</p>
     </div>
@@ -33,6 +33,32 @@
       <p>Zichun Ye, <strong>Runqi Wang</strong>, Xutong Liu, Shuai Li.</p>
       <p><em>Preprint.</em></p>
       <p>We propose an efficient algorithm achieving near-optimal regret for stochastic combinatorial semi-bandits, shaving off the <math aria-label="log T"><mi mathvariant="normal">log</mi><mi>T</mi></math> term.</p>
+    </div>
+  </article>
+</div>
+
+<h2 class="section-heading" style="margin-top: 2rem; font-size: 1.8rem">Working Papers</h2>
+<div class="entry-list">
+  <article class="entry-card publication-card">
+    <a class="entry-art" href="contents/images/proof-feedback.svg" target="_blank" rel="noopener noreferrer" aria-label="Enlarge diagram: Compiler Feedback for Automated Proof Repair">
+      <img src="contents/images/proof-feedback.svg" alt="Diagnostics → Repair → Verify" width="480" height="174" loading="lazy">
+    </a>
+    <div class="entry-text">
+      <h3>Compiler Feedback for Automated Proof Repair</h3>
+      <p><strong>Runqi Wang<sup>*†</sup></strong>, Zhaoyang Chen<sup>*</sup>, Yiqing Lin<sup>†</sup>.</p>
+      <p><em>Submitted.</em></p>
+      <p>We compare ways of presenting compiler errors to language models and measure how they affect proof repair success and cost.</p>
+    </div>
+  </article>
+  <article class="entry-card publication-card">
+    <a class="entry-art" href="contents/images/policy-learning.svg" target="_blank" rel="noopener noreferrer" aria-label="Enlarge diagram: Policy Identification in Structured Bandits">
+      <img src="contents/images/policy-learning.svg" alt="Sample → Compare → Decide" width="480" height="174" loading="lazy">
+    </a>
+    <div class="entry-text">
+      <h3>Policy Identification in Structured Bandits</h3>
+      <p><strong>Runqi Wang<sup>*</sup></strong>, Yiheng Hong<sup>*</sup>, Yiqing Lin<sup>†</sup>.</p>
+      <p><em>In preparation.</em></p>
+      <p>We study how relationships between rankings can reduce the number of observations needed to identify optimal policies.</p>
     </div>
   </article>
 </div>
