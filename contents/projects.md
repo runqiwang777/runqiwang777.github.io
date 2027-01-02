@@ -15,7 +15,7 @@
         </span>
       </h3>
       <p class="entry-date"><em>August 2026 – present.</em></p>
-      <p>A typed repair agent with compiler-validated example retrieval for Lean 4.</p>
+      <p>When Lean 4 rejects an AI-generated proof, TRACER uses compiler diagnostics and optional examples verified by Lean to guide the model’s next attempt, then checks each revision against the original theorem.</p>
     </div>
   </article>
   <article class="entry-card">
@@ -34,7 +34,7 @@
         </span>
       </h3>
       <p class="entry-date"><em>October 2026.</em></p>
-      <p>A lightweight skill for extracting alpha insights from quantitative research reports.</p>
+      <p>To help analysts judge whether a finding could translate into alpha, QuantGlean traces claims back to the report, flags assumptions and limitations, and proposes testable hypotheses when the evidence supports them.</p>
     </div>
   </article>
 </div>
