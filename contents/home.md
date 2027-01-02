@@ -12,4 +12,6 @@ B.S. in Double major of Mathematics & Applied Mathematics and Artificial Intelli
 
 ### 🔍 Research Interests
 
-My research focuses on **AI4Quant**, the application of AI to quantitative finance. I am interested in using machine learning to develop systematic trading strategies and large language models (LLMs) to identify information beyond what existing signals capture for investment research. My work on multi-armed bandits informs how I approach a problem central to quantitative investing: making sequential decisions under uncertainty.
+My research focuses on **AI4Quant**, driven by a central question: **How can we turn limited, noisy, and costly information into better investment decisions?**
+
+My work on multi-armed bandits explores how information structure and sampling efficiency shape sequential decision-making under uncertainty. Building on this foundation, I am interested in using **machine learning** to discover predictive signals and develop systematic trading strategies, and **LLM-based agents** to extract incremental information from unstructured financial data and generate testable alpha hypotheses.
