@@ -14,7 +14,7 @@
       </h3>
       <p>Zichun Ye<sup>*</sup>, <strong>Runqi Wang<sup>*</sup></strong>, Xuchuang Wang, Xutong Liu, Shuai Li, Mohammad Hajiesmaili.</p>
       <p><em>Preprint.</em></p>
-      <p>We introduce machine unlearning for stochastic multi-armed bandits with offline data and establish provable unlearning guarantees.</p>
+      <p>Under strict privacy constraints, Gaussian noise can obscure the best arm, so we derive when to switch from adding noise to rolling back deleted observations to preserve decision quality.</p>
     </div>
   </article>
   <article class="entry-card publication-card">
@@ -32,7 +32,7 @@
       </h3>
       <p>Zichun Ye, <strong>Runqi Wang</strong>, Xutong Liu, Shuai Li.</p>
       <p><em>Preprint.</em></p>
-      <p>We propose an efficient algorithm achieving near-optimal regret for stochastic combinatorial semi-bandits, shaving off the <math aria-label="log T"><mi mathvariant="normal">log</mi><mi>T</mi></math> term.</p>
+      <p>CUCB pays an extra logarithmic factor in regret for maintaining high confidence at every round, so we design CMOSS to adjust exploration to each arm’s sample count and achieve near-optimal regret without that factor.</p>
     </div>
   </article>
 </div>
@@ -47,7 +47,7 @@
       <h3>Compiler Feedback for Automated Proof Repair</h3>
       <p><strong>Runqi Wang<sup>*†</sup></strong>, Zhaoyang Chen<sup>*</sup>, Yiqing Lin<sup>†</sup>.</p>
       <p><em>Submitted.</em></p>
-      <p>We compare ways of presenting compiler errors to language models and measure how they affect proof repair success and cost.</p>
+      <p>We found that shortening compiler diagnostics saved input tokens but led to fewer successful repairs on our benchmark, so we recommend measuring cost per accepted repair on the target workload.</p>
     </div>
   </article>
   <article class="entry-card publication-card">
@@ -58,7 +58,7 @@
       <h3>Policy Identification in Structured Bandits</h3>
       <p><strong>Runqi Wang<sup>*</sup></strong>, Yiheng Hong<sup>*</sup>, Yiqing Lin<sup>†</sup>.</p>
       <p><em>In preparation.</em></p>
-      <p>We study how relationships between rankings can reduce the number of observations needed to identify optimal policies.</p>
+      <p>Separate projections can lose all information by admitting a winner in one regime with no compatible winner in the other, so we characterize exactly when they suffice and show how a single joint swap recovers the exact projection.</p>
     </div>
   </article>
 </div>
